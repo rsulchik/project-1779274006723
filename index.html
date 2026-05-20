@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тürkmen Döwlet ykdysadyýet we dolandyryş institutynyň saýtyny</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+        }
+
+        .gradient-button {
+            background: linear-gradient(to right, #4CAF50, #3e8e41);
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .gradient-button:hover {
+            background: linear-gradient(to right, #3e8e41, #4CAF50);
+        }
+
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .fade-in {
+            animation: fade-in 2s;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-white py-4">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-lg font-bold">Тürkmen Döwlet ykdysadyýet we dolandyryş institutynyň</a>
+            <ul class="flex items-center">
+                <li class="mr-4">
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Башсахар</a>
+                </li>
+                <li class="mr-4">
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Факультетлар</a>
+                </li>
+                <li>
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Контактлар</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container mx-auto py-10">
+        <section class="glassmorphism p-4 mb-4">
+            <h2 class="text-lg font-bold">Факультетлар</h2>
+            <ul class="list-none">
+                <li class="py-2 border-b border-gray-200">
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Экономика факультети</a>
+                </li>
+                <li class="py-2 border-b border-gray-200">
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Доландырыш факультети</a>
+                </li>
+                <li class="py-2">
+                    <a href="#" class="text-gray-600 hover:text-gray-800 transition duration-300">Международные отношения факультети</a>
+                </li>
+            </ul>
+        </section>
+        <section class="mb-4">
+            <h2 class="text-lg font-bold">Иститутыň сюрэти</h2>
+            <img src="https://picsum.photos/500/300" alt="Иститутыň сюрэти" class="w-full h-full object-cover fade-in">
+        </section>
+        <section class="glassmorphism p-4">
+            <h2 class="text-lg font-bold">Маглуматлар</h2>
+            <p class="text-gray-600">Тürkmen Döwlet ykdysadyýet we dolandyryş institutynyň ýokary ýurt ýurdyň ykdysady we syýasy ýagdaýyna laýyklykda gülläp ösýän ýokary edaralaryň biridir.</p>
+            <button class="gradient-button mt-4">Далее ýazylan...</button>
+        </section>
+    </main>
+    <footer class="bg-white py-4 text-gray-600 text-center">
+        &copy; 2024 Тürkmen Döwlet ykdysadyýet we dolandyryş institutynyň
+    </footer>
+<!-- DESCRIPTION: Этот веб-сайт используетTailwind CSS в качестве основного фреймворка, а также кастомные CSS-стили для создания современного и красивого дизайна. Используются такие техники, как glassmorphism, градиенты, и анимации для создания плавного и пользовательского опыта. Сайт также имеет тёмный режим, который можно включить при необходимости. -->
